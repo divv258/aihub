@@ -1,0 +1,4 @@
+export const BLOCKS = {
+  grass: { id: 1, name: 'Grass', color: '#5d9e43', solid: true, icon: '🌱' }, dirt: { id: 2, name: 'Dirt', color: '#875837', solid: true, icon: '▦' }, stone: { id: 3, name: 'Stone', color: '#71808a', solid: true, icon: '◆' }, wood: { id: 4, name: 'Wood', color: '#9b653b', solid: true, icon: '▥' }, leaves: { id: 5, name: 'Leaves', color: '#39754a', solid: true, icon: '✦', transparent: true }, sand: { id: 6, name: 'Sand', color: '#d8bd7d', solid: true, icon: '◒' }, glass: { id: 7, name: 'Glass', color: '#9cdde0', solid: true, icon: '◇', transparent: true }, water: { id: 8, name: 'Water', color: '#438fc9', solid: false, icon: '≈', transparent: true },
+};
+export const PALETTE = Object.keys(BLOCKS); export const byId = Object.fromEntries(Object.entries(BLOCKS).map(([k,v]) => [v.id, k]));
